@@ -1,41 +1,413 @@
-[{
-    "nome": "Em outra vida talvez?",
-    "autor": "Taylor Jenkins Reid",
-    "genero": "Ficção, Mulheres Contemporâneas, Romance, Contemporânea",
-    "sinopse":"E se tudo o que fosse possível acontecesse? Em outra vida, talvez? nos apresenta, em realidades paralelas, os desdobramentos e as consequências de duas escolhas diferentes da protagonista Hannah Martin, uma mulher forte e espirituosa que, aos 29 anos, sente-se perdida. Hannah já morou em várias cidades e trabalhou em incontáveis lugares desde que terminou os estudos  mas nada disso a ajudou a decidir qual rumo dar à vida.",
-    "site": "https://www.record.com.br/produto/em-outra-vida-talvez-3/?srsltid=AfmBOooFxwT4zFXsjvZ-KylVgBijk3nylUoDvUStc00Z71-3mAw0WMga",
-    "capa": "https://m.media-amazon.com/images/I/71L7r2oK0HL._AC_UF350,350_QL50_.jpg"
-},
-{
-    "nome":"A guerra da papoula – Vol. 1",
-    "autor": "R.F. Kuang",
-    "genero": "Fantasia e Ficção Científica",
-    "sinopse":"Em A Guerra da Papoula, R.F. Kuang constrói com maestria um universo de deuses e monstros inspirado na Segunda Guerra Sino-Japonesa, na história militar da China no século XX e na ascensão de Mao Tsé-Tung ao poder. Considerado uma das 100 melhores fantasias de todos os tempos pela revista Time, o livro é uma história brutal e comovente sobre uma jovem que deseja salvar sua nação a qualquer custo e as consequências devastadoras da guerra.",
-    "site": "https://loja.intrinseca.com.br/a-guerra-da-papoula-vol-1/",
-    "capa": "https://m.media-amazon.com/images/I/613YunBw8yL._AC_UF1000,1000_QL80_.jpg"
-},
-{
-    "nome": "Duna",
-    "autor": "Frank Herbert",
-    "genero": "Ficção científica, Aventura, Fantasia",
-    "sinopse": "Uma mistura de aventura e misticismo, ecologia e política, este romance ganhador dos prêmios Hugo e Nebula deu início a uma das mais épicas histórias de toda a ficção científica. A saga da família Atreides em um futuro distante, em um planeta desértico onde a água é o bem mais precioso e a luta pelo poder se desenrola em meio a intrigas políticas e religiosas.",
-    "site": "https://editoraaleph.com.br/products/duna-1?srsltid=AfmBOorCoy9bqIvihzlf1IEmAuYjTO3fiQ56wLSEd7I2pTga93iwh0sG&variant=47781889966363",
-    "capa": "https://m.media-amazon.com/images/I/81zN7udGRUL.jpg"
-},
-{
-    "nome": "O Hobbit",
-    "autor": "J.R.R. Tolkien",
-    "genero": "Fantasia, Aventura, Literatura infantil",
-    "sinopse": "Bilbo Bolseiro é um hobbit que leva uma vida confortável e sem ambições, raramente aventurando-se para além de sua despensa. Mas seu contentamento é perturbado quando o mago Gandalf e uma companhia de anões batem à sua porta e o levam para uma expedição. Eles planejam roubar o tesouro guardado por Smaug, o Magnífico, um dragão grande e muito perigoso.",
-    "site": "https://harpercollins.com.br/products/o-hobbit-edicao-de-luxo-ilustrado-por-alan-lee-jrr-tolkien?srsltid=AfmBOoqcF2S5xH2ZZThPiR7KEupi4XtnvSOY6TczXhJzmshPsb0QHGC6&variant=44643701719206",
-    "capa": "https://m.media-amazon.com/images/I/91M9xPIf10L.jpg"
-},
-{
-    "nome": "A Revolução dos Bichos",
-    "autor": "George Orwell",
-    "genero": "Sátira, Ficção política, Distopia",
-    "sinopse": "Cansados da exploração a que são submetidos pelos humanos, os animais da Granja do Solar se rebelam e tomam o controle. Liderados pelos porcos, eles buscam criar uma sociedade igualitária, mas a nova ordem logo se transforma em uma tirania ainda mais opressiva que a anterior. Uma alegoria poderosa sobre o poder e a corrupção.",
-    "site": "https://www.amazon.com.br/Revolu%C3%A7%C3%A3o-dos-Bichos-conto-fadas/dp/8535909559",
-    "capa": "https://m.media-amazon.com/images/I/612QiXA+FyL._AC_UF1000,1000_QL80_.jpg"
-}
+[
+    {
+        "nome": "Em outra vida talvez?",
+        "autor": "Taylor Jenkins Reid",
+        "genero": "Ficção, Mulheres Contemporâneas, Romance, Contemporânea",
+        "sinopse": "E se tudo o que fosse possível acontecesse? Em outra vida, talvez? nos apresenta, em realidades paralelas, os desdobramentos e as consequências de duas escolhas diferentes da protagonista Hannah Martin, uma mulher forte e espirituosa que, aos 29 anos, sente-se perdida. Hannah já morou em várias cidades e trabalhou em incontáveis lugares desde que terminou os estudos  mas nada disso a ajudou a decidir qual rumo dar à vida.",
+        "site": "https://www.record.com.br/produto/em-outra-vida-talvez-3/?srsltid=AfmBOooFxwT4zFXsjvZ-KylVgBijk3nylUoDvUStc00Z71-3mAw0WMga",
+        "capa": "https://m.media-amazon.com/images/I/71L7r2oK0HL._AC_UF350,350_QL50_.jpg"
+    },
+    {
+        "nome": "A guerra da papoula – Vol. 1",
+        "autor": "R.F. Kuang",
+        "genero": "Fantasia e Ficção Científica",
+        "sinopse": "Em A Guerra da Papoula, R.F. Kuang constrói com maestria um universo de deuses e monstros inspirado na Segunda Guerra Sino-Japonesa, na história militar da China no século XX e na ascensão de Mao Tsé-Tung ao poder. Considerado uma das 100 melhores fantasias de todos os tempos pela revista Time, o livro é uma história brutal e comovente sobre uma jovem que deseja salvar sua nação a qualquer custo e as consequências devastadoras da guerra.",
+        "site": "https://loja.intrinseca.com.br/a-guerra-da-papoula-vol-1/",
+        "capa": "https://m.media-amazon.com/images/I/613YunBw8yL._AC_UF1000,1000_QL80_.jpg"
+    },
+    {
+        "nome": "Duna",
+        "autor": "Frank Herbert",
+        "genero": "Ficção científica, Aventura, Fantasia",
+        "sinopse": "Uma mistura de aventura e misticismo, ecologia e política, este romance ganhador dos prêmios Hugo e Nebula deu início a uma das mais épicas histórias de toda a ficção científica. A saga da família Atreides em um futuro distante, em um planeta desértico onde a água é o bem mais precioso e a luta pelo poder se desenrola em meio a intrigas políticas e religiosas.",
+        "site": "https://editoraaleph.com.br/products/duna-1?srsltid=AfmBOorCoy9bqIvihzlf1IEmAuYjTO3fiQ56wLSEd7I2pTga93iwh0sG&variant=47781889966363",
+        "capa": "https://m.media-amazon.com/images/I/81zN7udGRUL.jpg"
+    },
+    {
+        "nome": "O Hobbit",
+        "autor": "J.R.R. Tolkien",
+        "genero": "Fantasia, Aventura, Literatura infantil",
+        "sinopse": "Bilbo Bolseiro é um hobbit que leva uma vida confortável e sem ambições, raramente aventurando-se para além de sua despensa. Mas seu contentamento é perturbado quando o mago Gandalf e uma companhia de anões batem à sua porta e o levam para uma expedição. Eles planejam roubar o tesouro guardado por Smaug, o Magnífico, um dragão grande e muito perigoso.",
+        "site": "https://harpercollins.com.br/products/o-hobbit-edicao-de-luxo-ilustrado-por-alan-lee-jrr-tolkien?srsltid=AfmBOoqcF2S5xH2ZZThPiR7KEupi4XtnvSOY6TczXhJzmshPsb0QHGC6&variant=44643701719206",
+        "capa": "https://m.media-amazon.com/images/I/91M9xPIf10L.jpg"
+    },
+    {
+        "nome": "A Revolução dos Bichos",
+        "autor": "George Orwell",
+        "genero": "Sátira, Ficção política, Distopia",
+        "sinopse": "Cansados da exploração a que são submetidos pelos humanos, os animais da Granja do Solar se rebelam e tomam o controle. Liderados pelos porcos, eles buscam criar uma sociedade igualitária, mas a nova ordem logo se transforma em uma tirania ainda mais opressiva que a anterior. Uma alegoria poderosa sobre o poder e a corrupção.",
+        "site": "https://www.amazon.com.br/Revolu%C3%A7%C3%A3o-dos-Bichos-conto-fadas/dp/8535909559",
+        "capa": "https://m.media-amazon.com/images/I/612QiXA+FyL._AC_UF1000,1000_QL80_.jpg"
+    },
+    {
+        "nome": "Mistborn: O Império Final",
+        "autor": "Brandon Sanderson",
+        "genero": "Fantasia Épica, Aventura",
+        "sinopse": "Kelsier, um ladrão habilidoso, reúne um grupo de especialistas para derrubar o Senhor Soberano, que governa o Império Final há mil anos sob uma chuva constante de cinzas e magia Alomântica.",
+        "site": "https://www.amazon.com.br/Mistborn-Imp%C3%A9rio-Final-Livro-ebook/dp/B0DM131PDH/ref=sr_1_1?adgrpid=111302065674&dib=eyJ2IjoiMSJ9.bv6joVhuh89XKw0gKmFVgFtwyZgvlzbCTSum_5bjUcNW3JczKxhmgrZQt8oLvKIRY63QXHlM-QFRwOvBwT2GFcNxW162BNWJT8woiXtzRAn4RBiM89HrMAbnfBJIjhzGkMzsb6hA0YbrBPq9tdTlazBOY0bJlJAYFbT4P1YTTmWF24VYaLIG8byIU4iNOpalJcXchdl_ER_JJiYrSGc7pRNEI-DabPPG4I4xZszvOOj3BDVKm73nn5CsAwgxJXkri6Y7obztM7CMlxp0KAcgWc5K5AguCMmFPqdBFHAW60E.7eLMRDQo_qb0cB9RmudbdINbMv0IcvDxoG-OuN6Pq0s&dib_tag=se&hvadid=595790226957&hvdev=c&hvlocphy=9196154&hvnetw=g&hvqmt=e&hvrand=14673579500111256802&hvtargid=kwd-397949146223&hydadcr=292_1015010874&keywords=mistborn+o+imp%C3%A9rio+final&mcid=9b92205c406b3539bbbbd2c9ed9e4345&qid=1764019342&sr=8-1",
+        "capa": "https://m.media-amazon.com/images/I/81xeFB6wIxL._SY425_.jpg",
+        "tags": [
+            "magia",
+            "revolução",
+            "épico",
+            "alomancia",
+            "distopia"
+        ]
+    },
+    {
+        "nome": "Fundação",
+        "autor": "Isaac Asimov",
+        "genero": "Ficção Científica, Ópera Espacial",
+        "sinopse": "Hari Seldon, usando a psicohistória, prevê a queda inevitável do Império Galáctico e estabelece a Fundação – uma comunidade de cientistas – para encurtar a Idade das Trevas vindoura.",
+        "site": "https://www.editorasuma.com.br/livros/fundacao/",
+        "capa": "https://images-na.ssl-images-amazon.com/images/I/81xUe7vL08L.jpg",
+        "tags": [
+            "império galáctico",
+            "futurismo",
+            "sociologia",
+            "psicohistória"
+        ]
+    },
+    {
+        "nome": "Garota Exemplar",
+        "autor": "Gillian Flynn",
+        "genero": "Suspense Psicológico, Thriller Doméstico",
+        "sinopse": "Nick Dunne torna-se o principal suspeito quando sua esposa, Amy, desaparece no dia do aniversário de casamento. A busca por Amy revela segredos perturbadores e manipulações complexas sobre o relacionamento deles.",
+        "site": "https://www.intrinseca.com.br/livro/garota-exemplar-2/",
+        "capa": "https://images-na.ssl-images-amazon.com/images/I/81M+yX4mSLL.jpg",
+        "tags": [
+            "casamento",
+            "mistério",
+            "suspense",
+            "manipulação",
+            "investigação"
+        ]
+    },
+    {
+        "nome": "Orgulho e Preconceito",
+        "autor": "Jane Austen",
+        "genero": "Romance Clássico, Ficção Histórica",
+        "sinopse": "A história de Elizabeth Bennet e Mr. Darcy, explorando questões de moralidade, criação, casamento e status social na Inglaterra do século XIX. O orgulho e o preconceito mútuos impedem a realização do amor.",
+        "site": "https://penguincompanhia.com.br/livros/orgulho-e-preconceito-2/",
+        "capa": "https://images-na.ssl-images-amazon.com/images/I/71Yx7uT7dGL.jpg",
+        "tags": [
+            "clássico",
+            "romance de época",
+            "Inglaterra",
+            "feminismo",
+            "cortejo"
+        ]
+    },
+    {
+        "nome": "Sapiens: Uma Breve História da Humanidade",
+        "autor": "Yuval Noah Harari",
+        "genero": "Não-Ficção, História, Filosofia",
+        "sinopse": "Uma exploração da jornada humana, desde a evolução do Homo sapiens até a era moderna, focando nas três grandes revoluções: Cognitiva, Agrícola e Científica.",
+        "site": "https://www.companhiadasletras.com.br/detalhe.php?codigo=13197",
+        "capa": "https://images-na.ssl-images-amazon.com/images/I/81L-eU1-EWL.jpg",
+        "tags": [
+            "história mundial",
+            "evolução",
+            "filosofia",
+            "ciência",
+            "antropologia"
+        ]
+    },
+    {
+        "nome": "Drácula",
+        "autor": "Bram Stoker",
+        "genero": "Horror Gótico, Literatura Clássica",
+        "sinopse": "O jovem advogado Jonathan Harker viaja para a Transilvânia para fechar negócios com o Conde Drácula, apenas para descobrir a natureza monstruosa de seu anfitrião e a ameaça que ele representa para Londres.",
+        "site": "https://www.editorazahar.com.br/livro/dracula-9788537817028",
+        "capa": "https://images-na.ssl-images-amazon.com/images/I/81wQ3m6XQML.jpg",
+        "tags": [
+            "vampiros",
+            "gótico",
+            "clássico",
+            "terror",
+            "Transilvânia"
+        ]
+    },
+    {
+        "nome": "Trono de Vidro",
+        "autor": "Sarah J. Maas",
+        "genero": "Fantasia Jovem Adulta, Romance",
+        "sinopse": "Celaena Sardothien, uma assassina lendária, é convocada para competir em um torneio real onde o vencedor se tornará a campeã do rei. Ela deve lutar pela sua liberdade e desvendar conspirações sombrias.",
+        "site": "https://www.editoragalerarecord.com.br/livro/trono-de-vidro/",
+        "capa": "https://images-na.ssl-images-amazon.com/images/I/91tK4vT8XyL.jpg",
+        "tags": [
+            "YA",
+            "assassinos",
+            "realeza",
+            "magia",
+            "aventura"
+        ]
+    },
+    {
+        "nome": "1984",
+        "autor": "George Orwell",
+        "genero": "Distopia, Ficção Científica Social",
+        "sinopse": "Winston Smith vive em Oceania, um estado totalitário sob a vigilância constante do Grande Irmão. Seu desejo proibido por individualidade e amor o leva a desafiar o Partido, com consequências aterradoras.",
+        "site": "https://penguincompanhia.com.br/livros/1984-2/",
+        "capa": "https://images-na.ssl-images-amazon.com/images/I/71rS5E316UL.jpg",
+        "tags": [
+            "totalitarismo",
+            "distopia",
+            "vigilância",
+            "política",
+            "clássico"
+        ]
+    },
+    {
+        "nome": "O Código Da Vinci",
+        "autor": "Dan Brown",
+        "genero": "Thriller, Mistério Histórico",
+        "sinopse": "O simbologista Robert Langdon é chamado para investigar um assassinato no Louvre que leva a uma caça ao tesouro por segredos ocultos dentro das obras de Leonardo Da Vinci e da história cristã.",
+        "site": "https://www.editorarocco.com.br/livros/o-codigo-da-vinci/",
+        "capa": "https://images-na.ssl-images-amazon.com/images/I/719FvU7wM9L.jpg",
+        "tags": [
+            "conspiração",
+            "simbologia",
+            "religião",
+            "mistério",
+            "Louvre"
+        ]
+    },
+    {
+        "nome": "Os Sete Maridos de Evelyn Hugo",
+        "autor": "Taylor Jenkins Reid",
+        "genero": "Ficção Contemporânea, Drama",
+        "sinopse": "A reclusa lenda de Hollywood, Evelyn Hugo, decide finalmente contar a verdade sobre sua vida glamourosa e escandalosa, escolhendo uma jornalista desconhecida para registrar a história dos seus sete casamentos.",
+        "site": "https://www.intrinseca.com.br/livro/os-sete-maridos-de-evelyn-hugo-3/",
+        "capa": "https://images-na.ssl-images-amazon.com/images/I/71qG4tYg8FL.jpg",
+        "tags": [
+            "Hollywood",
+            "celebridade",
+            "drama",
+            "biografia fictícia"
+        ]
+    },
+    {
+        "nome": "Minha História",
+        "autor": "Michelle Obama",
+        "genero": "Não-Ficção, Memórias, Biografia",
+        "sinopse": "Michelle Obama compartilha sua jornada íntima, desde a infância no South Side de Chicago e a vida como executiva, até os anos como Primeira-Dama na Casa Branca, focando em identidade e esperança.",
+        "site": "https://www.companhiadasletras.com.br/detalhe.php?codigo=13904",
+        "capa": "https://images-na.ssl-images-amazon.com/images/I/81T68x9w7XL.jpg",
+        "tags": [
+            "política",
+            "memórias",
+            "feminismo",
+            "biografia",
+            "Estados Unidos"
+        ]
+    },
+    {
+        "nome": "Deuses Americanos",
+        "autor": "Neil Gaiman",
+        "genero": "Fantasia Urbana, Mitologia",
+        "sinopse": "Shadow Moon, recém-saído da prisão, encontra Mr. Wednesday, que o recruta para uma guerra iminente entre os Velhos Deuses da mitologia e os Novos Deuses da tecnologia e da mídia moderna na América.",
+        "site": "https://www.intrinseca.com.br/livro/deuses-americanos-2/",
+        "capa": "https://images-na.ssl-images-amazon.com/images/I/81xU2p6F-qL.jpg",
+        "tags": [
+            "mitologia",
+            "deuses",
+            "fantasia urbana",
+            "road trip"
+        ]
+    },
+    {
+        "nome": "Neuromancer",
+        "autor": "William Gibson",
+        "genero": "Ficção Científica, Cyberpunk",
+        "sinopse": "Case, um hacker caído em desgraça, é contratado por um misterioso benfeitor para realizar um último e perigoso golpe no ciberespaço, envolvendo inteligências artificiais e megacorporações em Tóquio.",
+        "site": "https://www.editoraaleph.com.br/livros/neuromancer/",
+        "capa": "https://images-na.ssl-images-amazon.com/images/I/81+Xk03+BTL.jpg",
+        "tags": [
+            "cyberpunk",
+            "inteligência artificial",
+            "hackers",
+            "futurismo",
+            "ciberespaço"
+        ]
+    },
+    {
+        "nome": "O Silêncio dos Inocentes",
+        "autor": "Thomas Harris",
+        "genero": "Thriller, Horror Psicológico",
+        "sinopse": "Clarice Starling, uma estagiária do FBI, é encarregada de entrevistar o canibal e brilhante psiquiatra Dr. Hannibal Lecter para obter informações que ajudem a capturar o serial killer Buffalo Bill.",
+        "site": "https://www.editorarocco.com.br/livros/o-silencio-dos-inocentes/",
+        "capa": "https://images-na.ssl-images-amazon.com/images/I/71Y-tL7oDML.jpg",
+        "tags": [
+            "serial killer",
+            "FBI",
+            "psicologia",
+            "terror",
+            "investigação"
+        ]
+    },
+    {
+        "nome": "Vermelho, Branco e Sangue Azul",
+        "autor": "Casey McQuiston",
+        "genero": "Romance LGBTQ+, Comédia Romântica",
+        "sinopse": "Alex Claremont-Diaz, o Primeiro Filho dos EUA, e o Príncipe Henry da Inglaterra, inimigos públicos, são forçados a fingir uma amizade que se transforma em um romance secreto e politicamente complicado.",
+        "site": "https://www.intrinseca.com.br/livro/vermelho-branco-e-sangue-azul-2/",
+        "capa": "https://images-na.ssl-images-amazon.com/images/I/81h9h1M5TmL.jpg",
+        "tags": [
+            "LGBTQ+",
+            "realeza",
+            "política",
+            "comédia romântica",
+            "YA"
+        ]
+    },
+    {
+        "nome": "O Nome da Rosa",
+        "autor": "Umberto Eco",
+        "genero": "Mistério Histórico, Ficção Filosófica",
+        "sinopse": "Em um mosteiro italiano do século XIV, o frade franciscano William de Baskerville e seu noviço Adso de Melk investigam uma série de assassinatos misteriosos ligados a um livro proibido na biblioteca.",
+        "site": "https://www.record.com.br/livros/o-nome-da-rosa/",
+        "capa": "https://images-na.ssl-images-amazon.com/images/I/71Qh2Y1Q4NL.jpg",
+        "tags": [
+            "Idade Média",
+            "filosofia",
+            "mistério",
+            "religião",
+            "semiótica"
+        ]
+    },
+    {
+        "nome": "O Leão, a Feiticeira e o Guarda-Roupa",
+        "autor": "C. S. Lewis",
+        "genero": "Fantasia, Literatura Infanto-juvenil",
+        "sinopse": "Quatro irmãos descobrem um mundo mágico chamado Nárnia através de um guarda-roupa, onde devem ajudar o leão Aslan a derrotar a malvada Feiticeira Branca, que mantém o reino em um inverno eterno.",
+        "site": "https://www.martinsfontespaulista.com.br/o-leao-a-feiticeira-e-o-guarda-roupa-41710.aspx/p",
+        "capa": "https://images-na.ssl-images-amazon.com/images/I/81rV3jKj2oL.jpg",
+        "tags": [
+            "magia",
+            "infanto-juvenil",
+            "aventura",
+            "clássico",
+            "alegoria"
+        ]
+    },
+    {
+        "nome": "Kindred",
+        "autor": "Octavia E. Butler",
+        "genero": "Ficção Científica, Ficção Histórica",
+        "sinopse": "Dana, uma mulher negra moderna, é transportada repetidamente de volta no tempo para uma plantação de Maryland do século XIX, onde deve salvar a vida de seu ancestral branco para garantir sua própria existência.",
+        "site": "https://www.morrobranco.com.br/kindred/",
+        "capa": "https://images-na.ssl-images-amazon.com/images/I/81L6t7R9kBL.jpg",
+        "tags": [
+            "escravidão",
+            "viagem no tempo",
+            "racismo",
+            "ficção especulativa"
+        ]
+    },
+    {
+        "nome": "A Estrada",
+        "autor": "Cormac McCarthy",
+        "genero": "Pós-apocalíptico, Drama",
+        "sinopse": "Um pai e seu filho viajam por uma paisagem americana devastada por um cataclismo não especificado. Eles buscam o sul para sobreviver ao frio, carregando apenas um carrinho de supermercado e o desejo de manter a humanidade.",
+        "site": "https://www.companhiadasletras.com.br/detalhe.php?codigo=12684",
+        "capa": "https://images-na.ssl-images-amazon.com/images/I/715QpU4gTOL.jpg",
+        "tags": [
+            "pós-apocalíptico",
+            "sobrevivência",
+            "drama",
+            "distopia",
+            "paternidade"
+        ]
+    },
+    {
+        "nome": "Dois Irmãos",
+        "autor": "Milton Hatoum",
+        "genero": "Ficção Brasileira, Drama Familiar",
+        "sinopse": "Ambientado em Manaus, o livro narra a história turbulenta e obsessiva dos gêmeos Yaqub e Omar, e o impacto destrutivo de sua rivalidade na família de imigrantes libaneses.",
+        "site": "https://www.companhiadasletras.com.br/detalhe.php?codigo=10673",
+        "capa": "https://images-na.ssl-images-amazon.com/images/I/819s6uR4HRL.jpg",
+        "tags": [
+            "Brasil",
+            "Manaus",
+            "drama familiar",
+            "rivalidade",
+            "imigração"
+        ]
+    },
+    {
+        "nome": "A Assombração da Casa da Colina",
+        "autor": "Shirley Jackson",
+        "genero": "Horror Psicológico, Gótico",
+        "sinopse": "Quatro pessoas se reúnem na lendária Casa da Colina, conhecida por sua atividade paranormal, para estudar o sobrenatural. Rapidamente, o local começa a jogar com a sanidade de seus hóspedes.",
+        "site": "https://www.darksidebooks.com.br/a-assombracao-da-casa-da-colina-9786555982186/p",
+        "capa": "https://images-na.ssl-images-amazon.com/images/I/8172kU8P8TL.jpg",
+        "tags": [
+            "casa assombrada",
+            "gótico",
+            "terror psicológico",
+            "isolamento",
+            "clássico"
+        ]
+    },
+    {
+        "nome": "Edda em Prosa",
+        "autor": "Snorri Sturluson",
+        "genero": "Mitologia, Literatura Nórdica",
+        "sinopse": "Uma obra fundamental para a mitologia nórdica, compilada no século XIII, que detalha a criação do mundo, as histórias dos deuses, como Odin e Thor, e o evento apocalíptico de Ragnarök.",
+        "site": "https://www.editorawmfmartinsfontes.com.br/edda-em-prosa-9788546903253/p",
+        "capa": "https://images-na.ssl-images-amazon.com/images/I/713T3m4l4rL.jpg",
+        "tags": [
+            "mitologia",
+            "nórdica",
+            "história",
+            "épico",
+            "clássico"
+        ]
+    },
+    {
+        "nome": "O Problema dos Três Corpos",
+        "autor": "Cixin Liu",
+        "genero": "Ficção Científica, Hard Sci-Fi",
+        "sinopse": "Durante a Revolução Cultural Chinesa, um sinal enviado ao espaço resulta em uma resposta alienígena. Décadas depois, um cientista precisa lidar com a ameaça de invasão de um planeta à beira da destruição.",
+        "site": "https://www.companhiadasletras.com.br/detalhe.php?codigo=14309",
+        "capa": "https://images-na.ssl-images-amazon.com/images/I/813RjVw6KRL.jpg",
+        "tags": [
+            "China",
+            "alienígenas",
+            "hard sci-fi",
+            "astrofísica",
+            "invasão"
+        ]
+    },
+    {
+        "nome": "O Júri",
+        "autor": "John Grisham",
+        "genero": "Thriller Legal, Drama",
+        "sinopse": "Um jovem advogado processa uma grande empresa de tabaco após a morte de um cliente por câncer de pulmão. A seleção do júri torna-se uma batalha de influência e corrupção com milhões em jogo.",
+        "site": "https://www.editorarocco.com.br/livros/o-juri/",
+        "capa": "https://images-na.ssl-images-amazon.com/images/I/81z8C2b-cFL.jpg",
+        "tags": [
+            "tribunal",
+            "suspense",
+            "legal",
+            "corrupção",
+            "drama"
+        ]
+    },
+    {
+        "nome": "Comunidades Imaginadas: Reflexões sobre a Origem e a Difusão do Nacionalismo",
+        "autor": "Benedict Anderson",
+        "genero": "Não-Ficção, Sociologia, Ciência Política",
+        "sinopse": "Anderson argumenta que a nação é uma 'comunidade imaginada' construída através de elementos culturais como a imprensa e a linguagem, rastreando a origem e a evolução do conceito de nacionalismo.",
+        "site": "https://www.companhiadasletras.com.br/detalhe.php?codigo=13959",
+        "capa": "https://images-na.ssl-images-amazon.com/images/I/61r5b-y-W1L.jpg",
+        "tags": [
+            "nacionalismo",
+            "sociologia",
+            "política",
+            "história",
+            "teoria"
+        ]
+    }
 ]
